@@ -1,0 +1,8 @@
+pandas
+networkx
+python-louvain
+pyvis
+streamlit
+requests
+plotly
+matplotlib
